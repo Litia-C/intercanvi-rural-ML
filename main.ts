@@ -27,6 +27,7 @@ let char: Sprite = null
 let lista_de_texto_index = 0
 let tilemap2 = tilemap`nivel1`
 tiles.setCurrentTilemap(tilemap2)
+scene.setBackgroundColor(7)
 lista_de_texto_index += 0
 let arbol = sprites.create(img`
     ................86..................
@@ -100,6 +101,7 @@ char = sprites.create(img`
     ........................
     ........................
     `, SpriteKind.Player)
+char.setPosition(30, 100)
 // Villager
 villager = sprites.create(img`
     . . . . f f f f f . . . . . . . 
@@ -119,7 +121,7 @@ villager = sprites.create(img`
     . . . f d d c d d b b d f . . . 
     . . . . f f f f f f f f f . . . 
     `, SpriteKind.npc)
-villager.setPosition(130, 80)
+villager.setPosition(130, 100)
 char_movement()
 lista_de_texto = ["Hola holita vecinito", "¿Quieres intercambiar algo?", "(A: Si B: No)"]
 scene.cameraFollowSprite(char)
